@@ -23,3 +23,8 @@ test('実績: スタンミじゃぱん（2024-11-27）が出演として入っ�
   const a = ACHIEVEMENTS.find(x => x.d === '2024-11-27')
   assert.ok(a && a.c === '出演' && a.u === 'https://www.youtube.com/watch?v=Xwu0NnTFUf8' && a.t.includes('ダイヤの原石オーディション'))
 })
+
+test('歩み: 2026.12.10「運命のVガチャ」のXトレンド入りが転機として入っている', () => {
+  const h = HISTORY.find(x => x.d === '2026.12.10')
+  assert.ok(h && h.kind === 'turn' && h.t.includes('運命のVガチャ') && h.u.startsWith('https://x.com/i/trending/'))
+})

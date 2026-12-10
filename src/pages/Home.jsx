@@ -204,7 +204,7 @@ function Characters() {
 /* ---------- 4. 遊ぶ・応援する ---------- */
 function Play() {
   const items = [
-    { u: LINKS.arcade, en: 'GAME', t: 'ゲーム屋台', b: 'スマホですぐ遊べるブラウザゲーム8本と、便利ツール。' },
+    { u: LINKS.arcade, en: 'GAME', t: 'ゲーム屋台', b: 'スマホですぐ遊べるブラウザゲーム10本と、便利ツール。' },
     { u: LINKS.booth, en: 'SHOP', t: 'BOOTH', b: 'グッズはこちら。' },
     { u: LINKS.fanicon, en: 'FANS', t: 'fanicon', b: 'ファンコミュニティ。' },
     { u: LINKS.note, en: 'READ', t: 'note', b: 'noteでも発信しています。' },

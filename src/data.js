@@ -147,6 +147,7 @@ export const HISTORY = [
   { d: '2026.01.15', kind: 'mile', t: 'TikTokフォロワー3,000人を達成' },
   { d: '2026.02.25', kind: 'mile', t: '3年間、毎日動画投稿を達成' },
   { d: '2026.11.08', kind: 'turn', t: 'Webゲーム・Webサイト制作を始める' },
+  { d: '2026.12.10', kind: 'turn', t: '「運命のVガチャ」がXのトレンドに載る', b: 'YouTubeとTwitchのVTuberが、1回回すごとに1人出てくるWebアプリ。ハッシュタグ「#運命のVガチャ」でも共有されました。', u: 'https://x.com/i/trending/2130694417057009994?s=20', ul: 'Xのトレンドを見る' },
   { d: '今', kind: 'turn', t: 'YouTube・TikTok・Xで投稿中', b: 'Webゲームやサイトの制作も手がけています。' },
 ]
 
@@ -214,7 +215,7 @@ export const LINK_GROUPS = [
   {
     title: '遊ぶ・応援する',
     links: [
-      { t: 'ゲーム屋台', s: 'スマホですぐ遊べるブラウザゲーム8本', u: LINKS.arcade, i: 'game' },
+      { t: 'ゲーム屋台', s: 'スマホですぐ遊べるブラウザゲーム10本', u: LINKS.arcade, i: 'game' },
       { t: 'BOOTH', s: 'グッズ', u: LINKS.booth, i: 'bag' },
       { t: 'fanicon', s: 'ファンコミュニティ', u: LINKS.fanicon, i: 'heart' },
       { t: 'note', s: '', u: LINKS.note, i: 'pen' },
