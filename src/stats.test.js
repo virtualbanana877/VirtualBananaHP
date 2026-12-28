@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { MANUAL_STATS, YOUTUBE_FALLBACK, asOfLabel, fmtFull, fmtMan, keyStats, parseCount, reachStats, statsNote } from './data.js'
+import { GAME_COUNT, LINK_GROUPS, MANUAL_STATS, YOUTUBE_FALLBACK, asOfLabel, fmtFull, fmtMan, keyStats, parseCount, reachStats, statsNote } from './data.js'
 
 test('数字の書式: 全桁（カンマ）と「万」', () => {
   assert.equal(fmtFull(6340), '6,340')
@@ -48,4 +48,10 @@ test('環境変数の数字の読み取り: カンマ・空白OK、読めなけ�
 
 test('環境変数なし（Node）では予備の値が使われる', () => {
   assert.deepEqual(MANUAL_STATS, { asOf: '2026-11', tiktok: 4610, x: 11800 })
+})
+
+test('ゲームの本数: 変数（環境変数なしなら10）がリンク集の文言に使われる', () => {
+  assert.equal(GAME_COUNT, 10)
+  const s = LINK_GROUPS.flatMap(g => g.items || g.links || []).find(x => x.t === 'ゲーム屋台')
+  assert.ok(s && s.s === `スマホですぐ遊べるブラウザゲーム${GAME_COUNT}本`)
 })

@@ -28,6 +28,8 @@ export const DAILY_START = '2023-02-25'
 const env = import.meta.env || {}   // Node（テスト・ビルド前の取得）では undefined
 /** '4,610' や ' 11800 ' → 4610 / 11800。数字として読めない・0以下なら null */
 export const parseCount = v => { const n = Number(String(v ?? '').replace(/[,\s]/g, '')); return Number.isFinite(n) && n > 0 ? n : null }
+// 「ゲーム屋台」のアプリの本数（サイトの文言に使う）。Cloudflareの環境変数 VITE_GAME_COUNT があればそちらを優先、なければこの 10
+export const GAME_COUNT = parseCount(env.VITE_GAME_COUNT) ?? 12
 export const MANUAL_STATS = {
   asOf: (env.VITE_STATS_AS_OF || '').trim() || '2026-11',
   tiktok: parseCount(env.VITE_TIKTOK_FOLLOWERS) ?? 4610,
@@ -215,7 +217,7 @@ export const LINK_GROUPS = [
   {
     title: '遊ぶ・応援する',
     links: [
-      { t: 'ゲーム屋台', s: 'スマホですぐ遊べるブラウザゲーム10本', u: LINKS.arcade, i: 'game' },
+      { t: 'ゲーム屋台', s: `スマホですぐ遊べるブラウザゲーム${GAME_COUNT}本`, u: LINKS.arcade, i: 'game' },
       { t: 'BOOTH', s: 'グッズ', u: LINKS.booth, i: 'bag' },
       { t: 'fanicon', s: 'ファンコミュニティ', u: LINKS.fanicon, i: 'heart' },
       { t: 'note', s: '', u: LINKS.note, i: 'pen' },

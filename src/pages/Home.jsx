@@ -2,9 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { CountUp, Icon, Marquee, PlaylistCard, SecHead, VideoCard, img, dot, tilt } from '../components.jsx'
 import { useChannelStats, useLatest } from '../useYouTube.js'
-import {
-  keyStats, FEATURED, PLAYLISTS, CHARACTERS, SERVICES, LINKS, dailyDay, countBy,
-} from '../data.js'
+import { keyStats, FEATURED, PLAYLISTS, CHARACTERS, SERVICES, LINKS, dailyDay, countBy, GAME_COUNT } from '../data.js'
 
 export default function Home() {
   const day = dailyDay()
@@ -204,7 +202,7 @@ function Characters() {
 /* ---------- 4. 遊ぶ・応援する ---------- */
 function Play() {
   const items = [
-    { u: LINKS.arcade, en: 'GAME', t: 'ゲーム屋台', b: 'スマホですぐ遊べるブラウザゲーム10本と、便利ツール。' },
+    { u: LINKS.arcade, en: 'GAME', t: 'ゲーム屋台', b: `スマホですぐ遊べるブラウザゲーム${GAME_COUNT}本と、便利ツール。` },
     { u: LINKS.booth, en: 'SHOP', t: 'BOOTH', b: 'グッズはこちら。' },
     { u: LINKS.fanicon, en: 'FANS', t: 'fanicon', b: 'ファンコミュニティ。' },
     { u: LINKS.note, en: 'READ', t: 'note', b: 'noteでも発信しています。' },
