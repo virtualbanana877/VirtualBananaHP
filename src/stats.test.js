@@ -27,6 +27,7 @@ test('数字の一覧: YouTubeは渡した値、TikTok・Xは MANUAL_STATS か�
   assert.equal(r['TikTokフォロワー'], fmtFull(MANUAL_STATS.tiktok))
   assert.equal(r['Xフォロワー'], fmtFull(MANUAL_STATS.x))
   assert.equal(keyStats(yt).find(s => s.l === 'YouTube総再生').n, '371万')
+  assert.equal(keyStats(yt, 1406).find(s => s.l === '毎日ショート投稿').n, '1,406')
 })
 
 test('予備の数字は、これまで画面に出していた値と同じ', () => {

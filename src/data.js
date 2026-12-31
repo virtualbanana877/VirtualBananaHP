@@ -45,10 +45,10 @@ export function asOfLabel(s) {                                                  
   return m ? `${m[1]}年${Number(m[2])}月${m[3] ? `${Number(m[3])}日` : ''}` : s
 }
 
-/** トップの数字（yt = { subs, views }） */
-export const keyStats = yt => [
+/** トップの数字（yt = { subs, views }、day = 毎日投稿の何日目か。省略時は今日の日数） */
+export const keyStats = (yt, day = dailyDay()) => [
   { n: '300+', l: '声真似レパートリー' },
-  { n: '1,300+', l: '毎日ショート投稿' },
+  { n: fmtFull(day), l: '毎日ショート投稿' },
   { n: fmtMan(yt.views), l: 'YouTube総再生' },
 ]
 /** 実績ページの「数字で見る」 */

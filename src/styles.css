@@ -41,7 +41,7 @@ body {
   word-break: keep-all; overflow-wrap: anywhere;   /* 改行は linebreak.js が入れた文節の切れ目だけ。収まらない時だけどこでも折る */
 }
 img { max-width: 100%; height: auto; display: block; }
-.nowrap { white-space: nowrap; }   /* 「1,300+」などの数字は途中で折らない */
+.nowrap { white-space: nowrap; }   /* 「300+」などの数字は途中で折らない */
 a { color: inherit; }
 h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; }
 ul, ol { padding: 0; list-style: none; }
